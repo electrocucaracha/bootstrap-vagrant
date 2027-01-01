@@ -46,7 +46,7 @@ runs:
         VBoxManage list runningvms --long
     - name: Upload VM logs
       if: failure()
-      uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # 6.0.0
+      uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # 7.0.2
       with:
         name: vm-logs-${{ inputs.os }}_${{ inputs.provider }}-${{ github.run_id }}
         path: |
